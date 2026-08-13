@@ -1,4 +1,4 @@
 nltk==3.5
-praw==7.3.0
+praw==8.0.3
 PyYAML==5.4.1
 python-binance==1.0.9
